@@ -7,3 +7,8 @@ _Ignacio can you add a brief summary here?_
 # Placeholder normalise
 
 _Rasmus can you add a brief summary here?_
+
+# Placeholder nanopore unmapped reads
+
+
+# Placeholder nanopore unclassified reads 
