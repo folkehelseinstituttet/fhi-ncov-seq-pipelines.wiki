@@ -10,6 +10,6 @@ _Rasmus can you add a brief summary here?_
 
 # Placeholder nanopore unmapped reads
 
-![](https://ibb.co/Rvkdr6x)
+![](<a href="https://ibb.co/Rvkdr6x"><img src="https://i.ibb.co/7YdLMpw/Mapped-Reads.png" alt="Mapped-Reads" border="0"></a>)
 
 # Placeholder nanopore unclassified reads 
