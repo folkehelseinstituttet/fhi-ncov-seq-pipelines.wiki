@@ -10,8 +10,8 @@ _Rasmus can you add a brief summary here?_
 
 # Placeholder nanopore unmapped reads
 
-In our hands we see 5-45% unmapped reads from nanopore reads
-
-<a href="https://ibb.co/Rvkdr6x"><img src="https://i.ibb.co/7YdLMpw/Mapped-Reads.png" alt="Mapped-Reads" border="0"></a>
-
 # Placeholder nanopore unclassified reads 
+
+In our hands we see 5-2 % uclassified reads from nanopore 
+
+<a href="https://ibb.co/swqmhy0"><img src="https://i.ibb.co/PhgmRw7/Unclassified.png" alt="Unclassified" border="0"></a>
